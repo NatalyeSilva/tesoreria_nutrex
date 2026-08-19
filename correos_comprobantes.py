@@ -222,6 +222,7 @@ def enviar_a_borradores():
             <p>
             <b>VICTOR DOMINGUEZ</b><br>
             Nutrex INC<br>
+            +595 976 771713<br>
             tesoreria2@nutrexinc.com
             </p>
             </body>
